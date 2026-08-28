@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#1E1B4B</color>
+    <color name="accent">#F59E0B</color>
+    <color name="ludo_red">#EF4444</color>
+    <color name="ludo_green">#10B981</color>
+    <color name="ludo_yellow">#FBBF24</color>
+    <color name="ludo_blue">#3B82F6</color>
+</resources>
